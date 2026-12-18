@@ -1,0 +1,378 @@
+/* Floating WhatsApp button + festive popup (legacy components, recoloured) */
+
+/* Floating WhatsApp button */
+
+.floating-whatsapp {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #df8088 0%, #cc243a 50%, #8f1929 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 6px 20px rgba(143, 25, 41, 0.45);
+  z-index: 9999;
+  cursor: pointer;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+  
+  /* Smooth interactive transition */
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
+              box-shadow 0.3s ease;
+}
+
+/* Hover effect mimicking high-end UI bounce & elevated glow */
+.floating-whatsapp:hover {
+  transform: scale(1.12) translateY(-3px);
+  box-shadow: 0 10px 28px rgba(143, 25, 41, 0.65);
+}
+
+.floating-whatsapp:active {
+  transform: scale(0.96);
+}
+
+/* WhatsApp icon */
+.whatsapp-icon {
+  position: relative;
+  z-index: 2;
+  transition: transform 0.3s ease;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.15));
+}
+
+.floating-whatsapp:hover .whatsapp-icon {
+  transform: scale(1.1);
+}
+
+/* Outer pulse ring animation */
+.whatsapp-pulse {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(204, 36, 58, 0.8);
+  animation: whatsappPulse 2.2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes whatsappPulse {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  70% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+/* Responsive layout for Mobile devices */
+@media (max-width: 768px) {
+  .floating-whatsapp {
+    width: 48px;
+    height: 48px;
+    bottom: 20px;
+    right: 20px;
+  }
+}
+      
+/* Festive popup */
+/* Festive popup (static parts; the mobile/desktop switches live in responsive.css) */
+.festive-popup {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(15, 10, 11, 0.72);
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10000;
+  padding: 24px 20px;
+}
+
+.festive-popup__modal {
+  background-color: #fdfcfb;
+  width: 88%;
+  max-width: 720px;
+  max-height: 88vh;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 18px;
+  position: relative;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+  border: 1px solid #e6e4e1;
+  box-sizing: border-box;
+}
+
+.festive-popup__close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(255, 255, 255, 0.95);
+  border: 1px solid #dcd9d4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 20;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.festive-popup__layout {
+  display: flex;
+  width: 100%;
+  align-items: stretch;
+}
+
+.festive-popup__image-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.festive-popup__image-frame {
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+}
+
+.festive-popup__image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+.festive-popup__content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  box-sizing: border-box;
+  position: relative;
+  overflow: hidden;
+}
+
+.festive-popup__border {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 12px;
+  z-index: 1;
+  opacity: 0.85;
+  background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="12" viewBox="0 0 24 12"><path d="M12 0l3 4.5h-6z M3 7a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z M21 7a1.5 1.5 0 1 1 0 3 1.5 1.5 0 0 1 0-3z M12 8a1 1 0 1 1 0 2 1 1 0 0 1 0-2z" fill="%238f1a2b"/></svg>');
+  background-repeat: repeat-x;
+  background-position: center;
+}
+
+.festive-popup__watermark {
+  position: absolute;
+  bottom: -20px;
+  right: -20px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.festive-popup__header {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.festive-popup__greeting-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.festive-popup__dash {
+  width: 20px;
+  height: 1px;
+  background-color: #db344a;
+}
+
+.festive-popup__greeting {
+  color: #a61d30;
+  font-size: 11px;
+  letter-spacing: 3px;
+  font-weight: 600;
+}
+
+.festive-popup__title {
+  color: #652b33;
+  font-family: 'Playfair Display', Georgia, serif;
+  margin: 6px 0 0 0;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.5px;
+}
+
+.festive-popup__separator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 12px 0 14px 0;
+  position: relative;
+  z-index: 2;
+}
+
+.festive-popup__separator-line-left {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #cc243a);
+}
+
+.festive-popup__separator-line-right {
+  flex: 1;
+  height: 1px;
+  background: linear-gradient(to left, transparent, #cc243a);
+}
+
+.festive-popup__separator-dot {
+  width: 16px;
+  height: 16px;
+  background-color: #652b33;
+  border: 2px solid #cc243a;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 8px;
+  box-shadow: 0 0 8px rgba(101, 43, 51, 0.4);
+}
+
+.festive-popup__separator-dot-inner {
+  width: 5px;
+  height: 5px;
+  background-color: #ffffff;
+  border-radius: 50%;
+}
+
+.festive-popup__body {
+  text-align: center;
+  margin-bottom: 18px;
+  position: relative;
+  z-index: 2;
+}
+
+.festive-popup__subtitle {
+  font-family: 'Playfair Display', Georgia, serif;
+  color: #1a1a1a;
+  margin: 0 0 6px 0;
+  font-weight: 600;
+}
+
+.festive-popup__description {
+  color: #555555;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.festive-popup__action {
+  margin-bottom: 16px;
+  position: relative;
+  z-index: 2;
+}
+
+.festive-popup__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  background: linear-gradient(135deg, #652b33 0%, #451d22 100%);
+  color: #ffffff;
+  text-decoration: none;
+  border-radius: 28px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  box-shadow: 0 5px 16px rgba(101, 43, 51, 0.3);
+  box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.festive-popup__footer {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  position: relative;
+  z-index: 2;
+}
+
+.festive-popup__contacts {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.festive-popup__contact-item {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  padding: 2px 0;
+}
+
+.festive-popup__contact-dot {
+  color: #db344a;
+  font-size: 9px;
+}
+
+.festive-popup__contact-label {
+  font-weight: 600;
+  color: #444444;
+}
+
+.festive-popup__contact-value {
+  color: #652b33;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.festive-popup__footer-divider {
+  width: 36px;
+  height: 1px;
+  background-color: #e3dfd8;
+  margin: 2px 0;
+}
+
+.festive-popup__brand-love {
+  font-size: 11px;
+  color: #777777;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.festive-popup__image-frame picture {
+  display: block;
+  width: 100%;
+}
+
+.festive-popup__highlight {
+  color: #652b33;
+  font-weight: 700;
+}

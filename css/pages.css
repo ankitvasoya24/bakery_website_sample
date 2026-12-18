@@ -1,0 +1,411 @@
+/* Page-specific styles converted from the React inline-style objects */
+
+/* About page */
+.about-page {
+  background: #fdfcfb;
+  font-family: 'Inter', sans-serif;
+  color: #5a3f42;
+  padding-top: 0px;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.about-container {
+  max-width: 1140px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.about-hero {
+  padding: 160px 20px 80px;
+  background: radial-gradient(circle at 10% 20%, rgba(231, 229, 225, 0.24) 0%, rgba(241, 240, 238, 0.28) 42%, rgba(253, 252, 251, 0) 90%);
+  text-align: center;
+}
+
+.about-hero__eyebrow-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 12px;
+}
+
+.about-hero__line {
+  width: 24px;
+  height: 1px;
+  background: #dbd5cb;
+}
+
+.about-hero__eyebrow {
+  color: #c82339;
+  font-size: 15px;
+  letter-spacing: 1.5px;
+  text-transform: lowercase;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 500;
+}
+
+.about-hero__heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 46px;
+  line-height: 1.15;
+  font-weight: 400;
+  color: #3a1d21;
+  margin: 0px 0 24px 0;
+  letter-spacing: -0.5px;
+}
+
+.about-hero__subtitle {
+  color: #912231;
+  font-size: 16px;
+  max-width: 600px;
+  margin: 0 auto;
+  font-weight: 400;
+  letter-spacing: 0.1px;
+}
+
+.about-story {
+  padding: 60px 0 140px;
+}
+
+.about-story__grid {
+  display: flex;
+  align-items: center;
+  gap: 80px;
+  flex-wrap: wrap;
+}
+
+.about-story__media {
+  flex: 1 1 460px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-story__glow {
+  position: relative;
+  width: 100%;
+  max-width: 460px;
+}
+
+.about-story__image {
+  width: 100%;
+  height: auto;
+  border-radius: 32px;
+  box-shadow: 0 40px 90px rgba(226, 166, 174, 0.45);
+  object-fit: cover;
+  display: block;
+}
+
+.about-story__content {
+  flex: 1 1 460px;
+}
+
+.about-story__heading {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  line-height: 1.2;
+  font-weight: 400;
+  color: #3a1d21;
+  margin: 0 0 28px 0;
+  letter-spacing: -0.2px;
+}
+
+.about-story__text {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.about-story__paragraph {
+  font-size: 15px;
+  line-height: 1.85;
+  color: #8b202f;
+  margin: 0;
+  font-weight: 400;
+}
+
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px 24px;
+  margin-top: 44px;
+  border-top: 1px dashed #e3ded6;
+  padding-top: 40px;
+}
+
+.about-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.about-feature__icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: #f5f3f1;
+  color: #db7079;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.about-feature__title {
+  margin: 0 0 3px 0;
+  font-size: 15px;
+  font-weight: 500;
+  color: #3a1d21;
+}
+
+.about-feature__subtitle {
+  font-size: 12.5px;
+  color: #c32e42;
+  display: block;
+  line-height: 1.4;
+}
+
+
+/* Catalog pages (Cakes defines the shared classes) */
+.catalog-page {
+  background: #fdfcfb;
+  font-family: 'Inter', sans-serif;
+  color: #4c2b2f;
+  padding-top: 140px;
+  box-sizing: border-box;
+  min-height: 100vh;
+}
+
+.catalog-header {
+  text-align: center;
+  margin-bottom: 35px;
+}
+
+.catalog-title {
+  color: #4c2b2f;
+  font-size: 42px;
+  font-family: 'Cormorant Garamond', serif;
+  font-weight: 600;
+  margin: 0 0 10px 0;
+}
+
+.catalog-description {
+  color: #a32637;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.catalog-container {
+  max-width: 1240px;
+  margin: 0 auto;
+  padding: 0 24px;
+  box-sizing: border-box;
+}
+
+.catalog-grid-section {
+  padding-bottom: 100px;
+}
+
+.catalog-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 30px;
+}
+
+.catalog-card {
+  background: #ffffff;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid #e9e8e6;
+  box-shadow: 0 10px 30px rgba(76, 43, 47, 0.04);
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  transform: scale(1) translateY(0);
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.4s ease;
+}
+
+.catalog-card__media {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #fdfcfb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.catalog-card__image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.catalog-card__body {
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.catalog-card__category {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #c82339;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.catalog-card__title {
+  color: #4c2b2f;
+  font-size: 22px;
+  font-family: 'Cormorant Garamond', serif;
+  margin: 0 0 8px 0;
+  font-weight: 500;
+}
+
+.catalog-card__text {
+  color: #a32637;
+  line-height: 1.6;
+  font-size: 13.5px;
+  margin: 0 0 20px 0;
+  min-height: 42px;
+}
+
+.catalog-card__footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  border-top: 1px dashed #e9e8e6;
+  padding-top: 16px;
+}
+
+.catalog-empty {
+  text-align: center;
+  padding: 60px 20px;
+  color: #a32637;
+}
+
+.catalog-card:hover {
+  transform: scale(1.015) translateY(-6px);
+  box-shadow: 0 20px 40px rgba(200, 35, 57, 0.12), 0 1px 3px rgba(76, 43, 47, 0.05);
+  border: 1px solid #c82339;
+}
+
+.catalog-card:hover .catalog-card__image {
+  transform: scale(1.09);
+}
+
+
+/* Cookies page deltas */
+.cookies-card__media {
+  position: relative;
+}
+
+.cookies-page .catalog-card:hover .catalog-card__image {
+  transform: scale(1.04);
+}
+
+
+/* Kids menu page deltas */
+.kids-header {
+  margin-bottom: 30px;
+}
+
+.kids-search {
+  position: relative;
+  max-width: 480px;
+  margin: 10px auto 40px;
+  display: flex;
+  align-items: center;
+}
+
+.kids-search__icon {
+  position: absolute;
+  left: 20px;
+  color: #c82339;
+  font-size: 14px;
+}
+
+.kids-search__input {
+  width: 100%;
+  padding: 14px 20px 14px 48px;
+  border-radius: 50px;
+  border: 1px solid #e9e8e6;
+  background: #ffffff;
+  font-size: 14px;
+  color: #4c2b2f;
+  outline: none;
+  box-shadow: 0 8px 24px rgba(76, 43, 47, 0.04);
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.kids-card__media {
+  position: relative;
+  width: 100%;
+  padding-top: 80%;
+  overflow: hidden;
+  background: #fdfcfb;
+}
+
+.kids-card__image {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.kids-card__badge {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+  background: rgba(255, 255, 255, 0.95);
+  color: #c82339;
+  border: 1px solid #e1dcd5;
+  border-radius: 30px;
+  padding: 5px 12px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  z-index: 2;
+}
+
+.kids-card__price-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: flex-start;
+  gap: 4px;
+  width: 100%;
+}
+
+.kids-card__price {
+  color: #c82339;
+  font-size: 20px;
+  font-weight: 600;
+  font-family: 'Cormorant Garamond', serif;
+}
+
+.kids-card__unit {
+  color: #c95e6c;
+  font-size: 13px;
+  font-family: 'Cormorant Garamond', serif;
+  font-style: italic;
+}
+
+.catalog-card:hover .kids-card__image {
+  transform: scale(1.04);
+}
+
+
