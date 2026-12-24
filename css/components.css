@@ -18,10 +18,10 @@
   cursor: pointer;
   text-decoration: none;
   -webkit-tap-highlight-color: transparent;
-  
+
   /* Smooth interactive transition */
-  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), 
-              box-shadow 0.3s ease;
+  transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275),
+    box-shadow 0.3s ease;
 }
 
 /* Hover effect mimicking high-end UI bounce & elevated glow */
@@ -61,10 +61,12 @@
     transform: scale(1);
     opacity: 0.9;
   }
+
   70% {
     transform: scale(1.6);
     opacity: 0;
   }
+
   100% {
     transform: scale(1.6);
     opacity: 0;
@@ -80,7 +82,7 @@
     right: 20px;
   }
 }
-      
+
 /* Festive popup */
 /* Festive popup (static parts; the mobile/desktop switches live in responsive.css) */
 .festive-popup {

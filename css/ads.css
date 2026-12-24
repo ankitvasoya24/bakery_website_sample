@@ -1,0 +1,56 @@
+/* Adsterra slots. Banners keep their official pixel sizes and stay inside the page width. */
+
+.ad-slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  max-width: 100%;
+  margin: 18px 0;
+  padding: 12px 0;
+  box-sizing: border-box;
+  overflow: hidden;
+  background: transparent;
+}
+
+.ad-slot__label {
+  margin: 0 0 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted, #75605e);
+}
+
+.ad-slot__frame {
+  display: block;
+  border: 0;
+  max-width: 100%;
+  background: transparent;
+  overflow: hidden;
+}
+
+.ad-slot--leaderboard {
+  min-height: 74px;
+}
+
+.ad-slot--skyscraper {
+  min-height: 632px;
+}
+
+.ad-slot[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 767.98px) {
+  .ad-slot {
+    margin: 14px 0;
+    padding: 10px 0;
+  }
+
+  .ad-slot--skyscraper {
+    display: none !important;
+  }
+}

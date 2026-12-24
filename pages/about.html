@@ -82,11 +82,17 @@
     <link rel="stylesheet" href="../css/pages.css" />
     <link rel="stylesheet" href="../css/responsive.css" />
     <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/ads.css" />
+    <script data-cfasync="false" src="https://afders.org/1/c421fa1c15d1b3a9e42f7c4490235131"></script>
   </head>
 
   <body data-page="about" data-root="../">
     <!-- Header is rendered by js/components.js -->
     <div id="site-header"></div>
+
+    <div class="ad-slot ad-slot--leaderboard" id="ad-leaderboard" aria-label="Advertisement">
+      <p class="ad-slot__label">Advertisement</p>
+    </div>
 
     <div class="about-page">
       <!-- ===== Hero banner ===== -->
@@ -233,11 +239,66 @@
     </div>
 
     <!-- Footer is rendered by js/components.js -->
+    <div class="ad-slot ad-slot--skyscraper" id="ad-skyscraper" aria-label="Advertisement" hidden>
+      <p class="ad-slot__label">Advertisement</p>
+    </div>
+
     <div id="site-footer"></div>
 
     <script src="../js/site-data.js"></script>
     <script src="../js/icons.js"></script>
     <script src="../js/components.js"></script>
     <script src="../js/navigation.js"></script>
+  
+    <template id="adsterra-320x50">
+    <script>
+      atOptions = {
+        'key' : '27149714c37b95b4f3443047763a1c1f',
+        'format' : 'iframe',
+        'height' : 50,
+        'width' : 320,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bicea.org/22/27149714c37b95b4f3443047763a1c1f"></script>
+    </template>
+    <template id="adsterra-728x90">
+    <script>
+      atOptions = {
+        'key' : 'fe8ed4a3a902428af02229dd2c95e2bc',
+        'format' : 'iframe',
+        'height' : 90,
+        'width' : 728,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bicea.org/22/fe8ed4a3a902428af02229dd2c95e2bc"></script>
+    </template>
+    <template id="adsterra-468x60">
+    <script>
+      atOptions = {
+        'key' : 'f657c4de8fbed6f12b073f05590308f2',
+        'format' : 'iframe',
+        'height' : 60,
+        'width' : 468,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bicea.org/22/f657c4de8fbed6f12b073f05590308f2"></script>
+    </template>
+    <template id="adsterra-160x600">
+    <script>
+      atOptions = {
+        'key' : '7c08027f2b97379bad610e320f866097',
+        'format' : 'iframe',
+        'height' : 600,
+        'width' : 160,
+        'params' : {}
+      };
+    </script>
+    <script data-cfasync="false" src="https://bicea.org/22/7c08027f2b97379bad610e320f866097"></script>
+    </template>
+    <script src="../js/ads.js"></script>
+    <script data-cfasync="false" src="https://bicea.org/14/eac1f9d99e37f1a2c5304842766ad6ec"></script>
   </body>
 </html>
